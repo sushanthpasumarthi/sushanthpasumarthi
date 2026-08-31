@@ -1,6 +1,6 @@
 ## Hi there 👋
+<--
 
-<!--
 Hi, I'm Sushanth
 Information Systems Student @ The University of Texas at Arlington
 
@@ -40,4 +40,4 @@ Tools: SQL • Power BI • Excel
 
 
 
--
+-->
