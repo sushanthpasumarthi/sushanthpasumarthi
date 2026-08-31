@@ -65,9 +65,9 @@ Currently building additional projects focused on **data analytics, databases, a
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: [LinkedIn](YOUR_LINKEDIN_URL)
-- 📧 Email: YOUR_EMAIL
-- 🌐 Portfolio: [Coming Soon](#)
+- 💼 LinkedIn: [LinkedIn]([YOUR_LINKEDIN_URL](www.linkedin.com/in/sushanthpasumarthi/))
+- 📧 Email: sushanth.pasumarthi@gmail.com
+- 🌐 Portfolio: [](sushanthpasumarthi.vercel.app)
 
 ---
 
