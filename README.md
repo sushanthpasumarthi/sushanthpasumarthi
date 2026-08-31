@@ -1,16 +1,43 @@
 ## Hi there 👋
 
 <!--
-**sushanthpasumarthi/sushanthpasumarthi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Sushanth
+Information Systems Student @ The University of Texas at Arlington
 
-Here are some ideas to get you started:
+I'm an Information Systems student at UT Arlington interested in using technology and data to solve business problems. I'm developing skills across data analytics, databases, enterprise systems, programming, and business technology through coursework, projects, and hands-on experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+🎓 Information Systems Student @ The University of Texas at Arlington
+💻 Interested in Information Systems, Data Analytics, IT, and Business Technology
+📊 Interested in turning data into actionable business insights
+🗄️ Learning database management and SQL
+☁️ Exploring cloud and enterprise technologies
+🛠️ Building projects to strengthen my technical and analytical skills
+🎯 Aspiring Technology & Information Systems Professional
+🧰 Skills & Technologies
+Data & Analytics
+SQL
+Excel
+Power BI
+Tableau
+Data Analysis
+Information Systems
+Database Management
+Systems Analysis
+Enterprise Systems
+Business Analytics
+Business Process Analysis
+Programming & Tools
+Python
+Git & GitHub
+SAP
+📂 Projects
+🏀 NBA Team Performance Analytics
+
+Analyzing NBA team performance and developing data-driven insights using SQL, Excel, and Power BI.
+
+Tools: SQL • Power BI • Excel
+
+
+
+-
